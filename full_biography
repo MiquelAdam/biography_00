@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Curriculum Vitae — Miquel Adams</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#7c3aed;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; background:linear-gradient(180deg,var(--bg),#071028); color:#e6eef8}
+    .wrap{max-width:900px;margin:32px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;box-shadow:0 10px 30px rgba(2,6,23,0.6);}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:12px;flex:0 0 120px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;padding:6px}
+    .avatar img{width:100%;height:100%;object-fit:contain}
+    h1{margin:0;font-size:28px}
+    .title{color:var(--muted);margin-top:6px}
+    .contact{margin-left:auto;text-align:right;color:var(--muted)}
+    .contact a{color:inherit;text-decoration:none}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px;backdrop-filter:blur(6px);}
+    .section-title{font-weight:700;margin-bottom:10px}
+    .muted{color:var(--muted);font-size:14px}
+    ul{padding-left:18px;margin:8px 0}
+    .skill{display:inline-block;padding:6px 10px;margin:6px 6px 0 0;border-radius:999px;background:var(--glass);font-size:13px}
+    .project{margin-bottom:12px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{margin-top:18px;font-size:13px;color:var(--muted);text-align:center}
+    /* responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr;}
+      .contact{text-align:left;margin-top:10px}
+      .avatar{width:96px;height:96px}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="avatar" aria-hidden="true">
+        <img src="https://officialpsds.com/imageview/7q/yx/7qyxz8_large.png?1521316555" 
+             alt="Foto Profil Miquel Adams" 
+             onerror="this.style.display='block';this.parentNode.style.fontSize='20px'">
+      </div>
+      <div>
+        <h1>Miquel Adams</h1>
+        <div class="title">Business Man and Program Computer</div>
+        <div class="muted" style="margin-top:8px">
+          Ringkasan singkat: Profesional dengan minat di bidang bisnis digital, ekonomi, dan pemrograman komputer. 
+          Terbuka untuk peluang pengembangan karier dan kolaborasi.
+        </div>
+      </div>
+      <div class="contact">
+        <div><strong>Email:</strong> miqueladams16@gmail.com</div>
+        <div><strong>Telepon:</strong> +6281297372428</div>
+        <div style="margin-top:6px">
+          <a href="https://github.com/MiquelAdam" target="_blank">github.com/MiquelAdam</a> • 
+          <a href="https://linkedin.com/in/MiquelAdam" target="_blank">linkedin.com/in/MiquelAdam</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <div class="section-title">Pendidikan</div>
+        <div>
+          <strong>Universitas MDP — S1 Business Man & Informatika (2026 – sekarang)</strong>
+          <div class="muted">Fokus pada pengembangan bisnis digital, ekonomi, dan pemrograman.</div>
+        </div>
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div>
+          <strong>IGS School — SMA/SMK (2017 – 2026)</strong>
+          <div class="muted">Konsentrasi: Pendidikan Ilmu Pengetahuan Sosial dan Ekonomi, aktif dalam organisasi sekolah.</div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div class="section-title">Pengalaman Kerja</div>
+        <div class="muted">Belum ada pengalaman kerja formal saat ini.</div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div class="section-title">Keahlian</div>
+        <div>
+          <span class="skill">Informatika</span>
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Python</span>
+        </div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div class="section-title">Sertifikat & Kursus</div>
+        <div class="muted">Belum ada sertifikat atau kursus yang dicantumkan saat ini.</div>
+      </section>
+
+      <aside class="card">
+        <div class="section-title">Project Pilihan</div>
+        <div class="project">
+          <strong>Project 1 — Nama Project</strong>
+          <div class="muted">Peran: Business Strategist • Tautan: <a href="#">github.com/MiquelAdam/project1</a></div>
+          <div>Deskripsi singkat: Strategi pengembangan bisnis dan integrasi teknologi komputer.</div>
+        </div>
+
+        <div class="project">
+          <strong>Project 2 — Nama Project</strong>
+          <div class="muted">Peran: Programmer • Tautan: <a href="#">github.com/MiquelAdam/project2</a></div>
+          <div>Deskripsi singkat: Aplikasi berbasis web dengan HTML/CSS/JS, responsive, deployed di GitHub Pages.</div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div class="section-title">Bahasa</div>
+        <div class="muted">English (Native) • Indonesia (Professional)</div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div class="section-title">Link & Media</div>
+        <div class="muted"><a href="#">Portfolio Image</a> • <a href="#">Drive / Portfolio PDF</a></div>
+      </aside>
+    </div>
+
+    <section class="card" style="margin-top:18px">
+      <div class="section-title">Deskripsi Lengkap & Catatan</div>
+      <p class="muted">Belum ada pengalaman deskripsi dan catatan untuk formal saat ini.</p>
+      <div style="margin-top:12px">
+        <a class="btn" href="#" onclick="alert('Ganti placeholder di file HTML sebelum publish')">Edit cepat (di local)</a>
+      </div>
+    </section>
+
+    <footer>
+      Dibuat dengan ❤️ menggunakan ChatGPT + Canva. Versi: 1.0
+    </footer>
+  </main>
+</body>
+</html>
